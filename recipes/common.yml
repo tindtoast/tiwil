@@ -13,6 +13,38 @@ modules:
         - tailscale
         - traceroute
 
+        # for building
+        - gcc
+        - gcc-c++
+        - bc
+        - bison
+        - flex
+        - patch
+        - pkgconf
+        - git
+        - curl
+        - tar
+        - xz
+        - zip
+        - unzip
+        - cpio
+        - rsync
+        - kmod
+        - perl
+        - python3
+        - openssl
+        - openssl-devel
+        - openssl-devel-engine
+        - elfutils-libelf-devel
+        - dwarves
+        - ncurses-devel
+        - ncurses-compat-libs
+        - zlib-devel
+        - libyaml-devel
+        - lz4
+        - zstd
+        - dtc
+
   - type: files
     files:
       - source: system
