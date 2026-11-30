@@ -5,9 +5,8 @@ modules:
     repos:
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
-    builddep:
-      skip-unavailable: true
     install:
+      skip-unavailable: true
       packages:
         - kitty
         - neovim
