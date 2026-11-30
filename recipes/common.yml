@@ -5,6 +5,8 @@ modules:
     repos:
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+    builddep:
+      skip-unavailable: true
     install:
       packages:
         - kitty
