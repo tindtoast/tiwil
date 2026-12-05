@@ -13,6 +13,7 @@ modules:
         - shellcheck
         - tailscale
         - traceroute
+        - scrcpy
 
   - type: files
     files:

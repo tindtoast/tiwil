@@ -7,4 +7,3 @@ install-brew-formulae:
 	gh \
 	nmap \
 	rclone \
-	scrcpy
