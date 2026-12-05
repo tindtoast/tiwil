@@ -10,6 +10,7 @@ modules:
       packages:
         - kitty
         - neovim
+        - scrcpy
         - shellcheck
         - tailscale
         - traceroute
