@@ -375,7 +375,7 @@ jobs:
           sudo cp /tmp/policy.json /etc/containers/policy.json
 
       - name: Build tiwil
-        uses: blue-build/github-action@v1.14.2
+        uses: blue-build/github-action@v1.15.0
         env:
           KERNEL_PRIVKEY: ${{ secrets.KERNEL_PRIVKEY }}
         with:
