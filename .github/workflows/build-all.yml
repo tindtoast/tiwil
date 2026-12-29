@@ -11,8 +11,9 @@ on:
     - cron: "40 6 * * *" # build at 6:40 UTC every day
 
   push:
-    branches-ignore: # don't rebuild for dependabot
+    branches-ignore: # don't rebuild for dependabot or renovate
       - "dependabot/**"
+      - "renovate/**"
       - "create-pull-request/**"
     paths-ignore: # don't rebuild if only documentation has changed
       - "**.md"
